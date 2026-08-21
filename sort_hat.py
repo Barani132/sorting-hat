@@ -38,7 +38,6 @@ elif answer ==4:
   g+=4
 else:
   print('wrong answer.')
-
 print('The total house points of Gryffindor is '+str(g))
 print('The total house points of Ravenclaw is '+str(r))
 print('The total house points of Hufflepuff is '+str(h))
